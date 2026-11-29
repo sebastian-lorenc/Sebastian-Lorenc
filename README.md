@@ -1,8 +1,8 @@
 # Cześć, jestem Sebastian 👋
 
-🔧 Field Service Technician w Hemmersbach (Wrocław)
-🎓 Student Informatyki w biznesie, Uniwersytet Ekonomiczny we Wrocławiu
-🎯 Cel: administracja systemami → DevOps / chmura
+-🔧 Field Service Technician w Hemmersbach (Wrocław)
+-🎓 Student Informatyki w biznesie, Uniwersytet Ekonomiczny we Wrocławiu
+-🎯 Cel: administracja systemami → DevOps / chmura
 
 ## 📚 Aktualnie się uczę
 - CompTIA A+ (Core 1 i Core 2)
