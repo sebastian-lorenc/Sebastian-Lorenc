@@ -21,4 +21,4 @@
 Polski (ojczysty) · Angielski (C1) · Niemiecki (A2)
 
 ## 📫 Kontakt
-https://www.linkedin.com/in/sebastian-lorenc-17800323a/
+https://www.linkedin.com/in/sebastian-lorenc
